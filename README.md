@@ -1,6 +1,4 @@
-# BaselineTCP
-
-**An Adaptive Queue-Aware Congestion Management Mechanism for Many-to-One TCP Networks Using OMNeT++**
+# An Adaptive Queue-Aware Congestion Management Mechanism for Many-to-One TCP Networks Using OMNeT++**
 
 An OMNeT++ 6.4.0 / INET 4.7.0 simulation that studies TCP congestion control when many clients upload data to one server through a single shared Wi-Fi (IEEE 802.11) access point. It compares a **TCP NewReno + DropTail baseline** with four improvements and evaluates them for **10, 20, 50 and 100 clients**.
 
